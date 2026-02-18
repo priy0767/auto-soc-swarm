@@ -1,0 +1,8 @@
+langchain-google-genai
+langchain
+langchain-community
+python-dotenv
+pydantic
+google-generativeai
+chainlit
+requests

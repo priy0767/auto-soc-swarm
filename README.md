@@ -54,5 +54,5 @@ The system is built on **LangGraph**, treating security workflows as a state mac
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/auto-soc-swarm.git](https://github.com/priy0767/auto-soc-swarm.git)
+git clone [https://github.com/priy0767/auto-soc-swarm.git](https://github.com/priy0767/auto-soc-swarm.git)
 cd auto-soc-swarm
